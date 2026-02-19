@@ -1,4 +1,3 @@
-# superstore-analysis
 # Superstore SQL Analysis
 
 This repository contains SQL queries written for analyzing the Superstore sales dataset.
